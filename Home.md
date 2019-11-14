@@ -9,7 +9,7 @@ AIO – Unified Ingress
 * Type: Load Balancer
 * NS_Prefix = AIO-HW
  
-```**3-Node – 2-Tier**```
+*3-Node – 2-Tier*
                 Bookinfo (namespace) 10.217.101.182
 * CIC
 * CPX
