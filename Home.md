@@ -1,22 +1,22 @@
 Welcome to the demos wiki!
 
-Demo Configuration:
+Demo Configurations:
  
-AIO – Unified Ingress | Test|
+AIO – Unified Ingress
                 Hello World (namespace) 10.217.101.183
-CIC
-VPX
-Type: Load Balancer
-NS_Prefix = AIO-HW
+* CIC
+* VPX
+* Type: Load Balancer
+* NS_Prefix = AIO-HW
  
-3-Node – 2-Tier
+```**3-Node – 2-Tier**```
                 Bookinfo (namespace) 10.217.101.182
-                CIC
-                CPX
-                VPX
-Type: Load Balancer
-NS_Prefix = 3N-BI
-                Metrics (Prometheus / Grafana)
+* CIC
+* CPX
+* VPX
+* Type: Load Balancer
+* NS_Prefix = 3N-BI
+* Metrics Exporter (Prometheus / Grafana)
  
 AIO Test
                 TBD
