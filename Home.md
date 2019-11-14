@@ -2,7 +2,7 @@ Welcome to the demos wiki!
 
 Demo Configuration:
  
-AIO – Unified Ingress
+AIO – Unified Ingress | Test|
                 Hello World (namespace) 10.217.101.183
 CIC
 VPX
