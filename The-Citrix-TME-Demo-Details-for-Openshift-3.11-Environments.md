@@ -1,6 +1,6 @@
 Demo Configurations files (yaml) contained in the repo:
  
-## AIO – Unified Ingress
+### AIO – Unified Ingress
 
 Demo Application Name: "Hello World" 
 (namespace) 10.217.101.183
@@ -9,7 +9,7 @@ Demo Application Name: "Hello World"
 * Type: Load Balancer
 * NS_Prefix = AIO-HW
  
-# #3-Node – 2-Tier
+### 3-Node – 2-Tier
 
 Demo Application Name: "Bookinfo" 
 (namespace) 10.217.101.182
