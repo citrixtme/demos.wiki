@@ -1,25 +1,26 @@
 Demo Configurations files (yaml) contained in the repo:
  
-### AIO – Unified Ingress
+### AIO – Unified Ingress Demo
 
 Demo Application Name: "Hello World" 
-(namespace) 10.217.101.183
-* CIC
-* VPX
+(namespace) = 
+
+* Citrix Ingress Controller
+* VPX External ADC
 * Type: Load Balancer
 * NS_Prefix = AIO-HW
  
-### 3-Node – 2-Tier
+### 3-Node – 2-Tier Demo
 
 Demo Application Name: "Bookinfo" 
-(namespace) 10.217.101.182
+(namespace) = 
 
-* CIC
-* CPX
-* VPX
+* Citrix Ingress Controller
+* CPX Container ADC
+* VPX External ADC 
 * Type: Load Balancer
 * NS_Prefix = 3N-BI
 * Metrics Exporter (Prometheus / Grafana)
  
 AIO Test
-                TBD
+ TBD
